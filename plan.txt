@@ -1,0 +1,6 @@
+1. UI
+-- CRUD
+-- Share
+-- AI Explainability
+2. Backend
+--Auth
