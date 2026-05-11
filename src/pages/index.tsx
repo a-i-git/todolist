@@ -1,15 +1,17 @@
 import React from 'react'
-import { Buttons } from '@/components/Button';
+import { Buttonclick } from '@/components/Buttonclick';
 import { Cards } from '@/components/Card';
 import { InputField } from '@/components/InputField';
+import Navbar from '@/components/Navbar';
 
 const index = () => {
   return (
     <>
-    <div className='flex items-center w-full justify-center pt-80'>
+    <Navbar props={{'background':"white"}}/>
+    <div className='flex items-center w-full justify-center pt-80' style={{backgroundColor:'black'}}>
         {/* <div> */}
             <InputField/>
-            <Buttons/>
+            <Buttonclick description="Add Note"/>
         {/* </div> */}
     </div>
     <div className='flex w-full justify-center pt-10'>
